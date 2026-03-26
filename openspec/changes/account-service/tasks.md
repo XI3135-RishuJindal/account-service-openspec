@@ -1,0 +1,32 @@
+# Implementation Tasks: Account Service (SVC-01)
+
+- [ ] Define Account, AccountDto, Money, and related domain models
+- [ ] Implement AccountRepository (JPA for PostgreSQL)
+- [ ] Implement RedisCache adapter for account data
+- [ ] Implement KafkaPublisher for account events
+- [ ] Implement SecurityInterceptor for OAuth2/mTLS enforcement
+- [ ] Integrate Vault via ConfigManager for secrets/configuration
+- [ ] Implement AccountService with business logic and orchestration
+- [ ] Implement AccountController with REST/gRPC endpoints
+- [ ] Implement authentication endpoints (`/api/v1/auth/login`, `/api/v1/auth/refresh`)
+- [ ] Implement health check endpoint (`/health`)
+- [ ] Implement error handling and standardized ErrorResponse model
+- [ ] Integrate with Transaction Service (gRPC) for transaction listing
+- [ ] Add caching logic for hot account data (Redis)
+- [ ] Add event publishing logic for account lifecycle (Kafka)
+- [ ] Add logging and metrics instrumentation (SLF4J, Prometheus)
+- [ ] Add distributed tracing (Jaeger)
+- [ ] Write OpenAPI 3.0 spec and ensure contract compliance
+- [ ] Implement pagination, filtering, and sorting for list endpoints
+- [ ] Enforce RBAC and fine-grained OAuth2 scopes
+- [ ] Add rate limiting and throttling (TODO: finalize policy)
+- [ ] Write integration and contract tests for all endpoints
+- [ ] Write unit tests for business logic and data access
+- [ ] Document error payloads and edge cases (TODO)
+- [ ] Confirm and document Kafka event schema (TODO)
+- [ ] Validate Vault integration and secret rotation
+- [ ] Configure Kubernetes deployment and scaling
+- [ ] Set up CI/CD pipeline for automated build/test/deploy
+- [ ] Monitor logs, metrics, and alerts in observability platform
+
+---
